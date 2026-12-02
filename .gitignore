@@ -5,3 +5,10 @@ __pycache__/
 .terraform/
 *.tfstate
 *.tfstate.backup
+
+# Terraform
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfvars
+crash.log
